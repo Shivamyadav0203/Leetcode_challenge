@@ -4,6 +4,7 @@
 ## Math
 |  |
 | ------- |
+| [0504-base-7](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0504-base-7) |
 | [1486-xor-operation-in-an-array](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/1486-xor-operation-in-an-array) |
 | [1837-sum-of-digits-in-base-k](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/1837-sum-of-digits-in-base-k) |
 | [1925-count-square-sum-triples](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/1925-count-square-sum-triples) |
@@ -17,6 +18,7 @@
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0032-longest-valid-parentheses) |
 | [0434-number-of-segments-in-a-string](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0434-number-of-segments-in-a-string) |
+| [0504-base-7](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0504-base-7) |
 ## Hash Table
 |  |
 | ------- |
