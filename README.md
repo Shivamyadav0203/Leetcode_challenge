@@ -6,6 +6,7 @@
 | ------- |
 | [0504-base-7](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0504-base-7) |
 | [1486-xor-operation-in-an-array](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/1486-xor-operation-in-an-array) |
+| [1822-sign-of-the-product-of-an-array](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1837-sum-of-digits-in-base-k](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/1837-sum-of-digits-in-base-k) |
 | [1925-count-square-sum-triples](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/1925-count-square-sum-triples) |
 | [2928-distribute-candies-among-children-i](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/2928-distribute-candies-among-children-i) |
@@ -64,6 +65,7 @@
 |  |
 | ------- |
 | [0179-largest-number](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0179-largest-number) |
+| [1822-sign-of-the-product-of-an-array](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/1822-sign-of-the-product-of-an-array) |
 ## Greedy
 |  |
 | ------- |
