@@ -19,6 +19,7 @@
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0032-longest-valid-parentheses) |
 | [0179-largest-number](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0179-largest-number) |
+| [0205-isomorphic-strings](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0205-isomorphic-strings) |
 | [0434-number-of-segments-in-a-string](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0434-number-of-segments-in-a-string) |
 | [0504-base-7](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0504-base-7) |
 | [2000-reverse-prefix-of-word](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/2000-reverse-prefix-of-word) |
@@ -26,6 +27,7 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0141-linked-list-cycle) |
+| [0205-isomorphic-strings](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0205-isomorphic-strings) |
 ## Linked List
 |  |
 | ------- |
