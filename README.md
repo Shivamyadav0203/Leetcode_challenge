@@ -29,6 +29,7 @@
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0141-linked-list-cycle) |
 | [0205-isomorphic-strings](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0205-isomorphic-strings) |
+| [0349-intersection-of-two-arrays](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0349-intersection-of-two-arrays) |
 ## Linked List
 |  |
 | ------- |
@@ -37,6 +38,7 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0141-linked-list-cycle) |
+| [0349-intersection-of-two-arrays](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0349-intersection-of-two-arrays) |
 | [2000-reverse-prefix-of-word](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/2000-reverse-prefix-of-word) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -68,6 +70,7 @@
 |  |
 | ------- |
 | [0179-largest-number](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0179-largest-number) |
+| [0349-intersection-of-two-arrays](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0349-intersection-of-two-arrays) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/1822-sign-of-the-product-of-an-array) |
 ## Greedy
 |  |
@@ -77,8 +80,13 @@
 |  |
 | ------- |
 | [0179-largest-number](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0179-largest-number) |
+| [0349-intersection-of-two-arrays](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0349-intersection-of-two-arrays) |
 ## Counting
 |  |
 | ------- |
 | [1704-determine-if-string-halves-are-alike](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/1704-determine-if-string-halves-are-alike) |
+## Binary Search
+|  |
+| ------- |
+| [0349-intersection-of-two-arrays](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0349-intersection-of-two-arrays) |
 <!---LeetCode Topics End-->
