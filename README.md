@@ -71,6 +71,7 @@
 | ------- |
 | [0179-largest-number](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0179-largest-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0349-intersection-of-two-arrays) |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/1822-sign-of-the-product-of-an-array) |
 ## Greedy
 |  |
@@ -89,4 +90,5 @@
 |  |
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0349-intersection-of-two-arrays) |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0744-find-smallest-letter-greater-than-target) |
 <!---LeetCode Topics End-->
