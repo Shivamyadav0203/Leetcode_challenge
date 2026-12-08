@@ -21,6 +21,7 @@
 | [0179-largest-number](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0179-largest-number) |
 | [0205-isomorphic-strings](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0205-isomorphic-strings) |
 | [0434-number-of-segments-in-a-string](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0434-number-of-segments-in-a-string) |
+| [0459-repeated-substring-pattern](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0459-repeated-substring-pattern) |
 | [0504-base-7](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0504-base-7) |
 | [1704-determine-if-string-halves-are-alike](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/1704-determine-if-string-halves-are-alike) |
 | [2000-reverse-prefix-of-word](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/2000-reverse-prefix-of-word) |
@@ -91,4 +92,16 @@
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0349-intersection-of-two-arrays) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0744-find-smallest-letter-greater-than-target) |
+## String Matching
+|  |
+| ------- |
+| [0459-repeated-substring-pattern](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0459-repeated-substring-pattern) |
+## Z Algorithm
+|  |
+| ------- |
+| [0459-repeated-substring-pattern](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0459-repeated-substring-pattern) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0459-repeated-substring-pattern](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0459-repeated-substring-pattern) |
 <!---LeetCode Topics End-->
