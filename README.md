@@ -70,6 +70,7 @@
 ## Array
 |  |
 | ------- |
+| [0135-candy](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0135-candy) |
 | [0179-largest-number](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0179-largest-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0349-intersection-of-two-arrays) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0744-find-smallest-letter-greater-than-target) |
@@ -77,6 +78,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0135-candy](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0135-candy) |
 | [0179-largest-number](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0179-largest-number) |
 ## Sorting
 |  |
