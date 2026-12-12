@@ -108,4 +108,8 @@
 |  |
 | ------- |
 | [0459-repeated-substring-pattern](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0459-repeated-substring-pattern) |
+## Database
+|  |
+| ------- |
+| [0176-second-highest-salary](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0176-second-highest-salary) |
 <!---LeetCode Topics End-->
