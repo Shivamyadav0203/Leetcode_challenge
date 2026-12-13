@@ -19,6 +19,7 @@
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0032-longest-valid-parentheses) |
+| [0125-valid-palindrome](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0125-valid-palindrome) |
 | [0179-largest-number](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0179-largest-number) |
 | [0205-isomorphic-strings](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0205-isomorphic-strings) |
 | [0434-number-of-segments-in-a-string](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0434-number-of-segments-in-a-string) |
@@ -39,6 +40,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0141-linked-list-cycle) |
 | [0349-intersection-of-two-arrays](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0349-intersection-of-two-arrays) |
 | [2000-reverse-prefix-of-word](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/2000-reverse-prefix-of-word) |
