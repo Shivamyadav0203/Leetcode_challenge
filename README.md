@@ -33,6 +33,7 @@
 | [0141-linked-list-cycle](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0141-linked-list-cycle) |
 | [0205-isomorphic-strings](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0205-isomorphic-strings) |
 | [0349-intersection-of-two-arrays](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0349-intersection-of-two-arrays) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 ## Linked List
 |  |
 | ------- |
@@ -77,6 +78,7 @@
 | [0179-largest-number](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0179-largest-number) |
 | [0260-single-number-iii](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0260-single-number-iii) |
 | [0349-intersection-of-two-arrays](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0349-intersection-of-two-arrays) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/1822-sign-of-the-product-of-an-array) |
 ## Greedy
