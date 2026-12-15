@@ -41,6 +41,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0011-container-with-most-water) |
 | [0125-valid-palindrome](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0141-linked-list-cycle) |
 | [0349-intersection-of-two-arrays](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0349-intersection-of-two-arrays) |
@@ -74,6 +75,7 @@
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0011-container-with-most-water) |
 | [0135-candy](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0135-candy) |
 | [0179-largest-number](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0179-largest-number) |
 | [0260-single-number-iii](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0260-single-number-iii) |
@@ -84,6 +86,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0011-container-with-most-water) |
 | [0135-candy](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0135-candy) |
 | [0179-largest-number](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0179-largest-number) |
 ## Sorting
