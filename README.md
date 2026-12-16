@@ -82,6 +82,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0349-intersection-of-two-arrays) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0744-find-smallest-letter-greater-than-target) |
+| [1550-three-consecutive-odds](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/1550-three-consecutive-odds) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/1822-sign-of-the-product-of-an-array) |
 ## Greedy
 |  |
