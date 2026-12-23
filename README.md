@@ -57,6 +57,7 @@
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0032-longest-valid-parentheses) |
+| [0403-frog-jump](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0403-frog-jump) |
 ## Stack
 |  |
 | ------- |
@@ -83,6 +84,7 @@
 | [0179-largest-number](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0179-largest-number) |
 | [0260-single-number-iii](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0260-single-number-iii) |
 | [0349-intersection-of-two-arrays](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0349-intersection-of-two-arrays) |
+| [0403-frog-jump](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0403-frog-jump) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
