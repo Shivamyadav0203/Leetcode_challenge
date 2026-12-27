@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0002-add-two-numbers) |
+| [0189-rotate-array](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0189-rotate-array) |
 | [0504-base-7](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0504-base-7) |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
 | [1486-xor-operation-in-an-array](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/1486-xor-operation-in-an-array) |
@@ -49,6 +50,7 @@
 | [0011-container-with-most-water](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0011-container-with-most-water) |
 | [0125-valid-palindrome](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0141-linked-list-cycle) |
+| [0189-rotate-array](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0189-rotate-array) |
 | [0349-intersection-of-two-arrays](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0349-intersection-of-two-arrays) |
 | [2000-reverse-prefix-of-word](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/2000-reverse-prefix-of-word) |
 ## Floyd's Cycle Finding Algorithm
@@ -84,6 +86,7 @@
 | [0011-container-with-most-water](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0011-container-with-most-water) |
 | [0135-candy](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0135-candy) |
 | [0179-largest-number](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0179-largest-number) |
+| [0189-rotate-array](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0189-rotate-array) |
 | [0260-single-number-iii](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0260-single-number-iii) |
 | [0349-intersection-of-two-arrays](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0349-intersection-of-two-arrays) |
 | [0403-frog-jump](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0403-frog-jump) |
