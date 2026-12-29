@@ -6,6 +6,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0002-add-two-numbers) |
 | [0189-rotate-array](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0189-rotate-array) |
+| [0292-nim-game](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0292-nim-game) |
 | [0504-base-7](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0504-base-7) |
 | [0989-add-to-array-form-of-integer](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0989-add-to-array-form-of-integer) |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
@@ -138,4 +139,24 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0002-add-two-numbers) |
+## Brainteaser
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0292-nim-game) |
+## Minimax
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0292-nim-game) |
+## Game Theory
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
