@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0002-add-two-numbers) |
+| [0067-add-binary](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0067-add-binary) |
 | [0189-rotate-array](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0189-rotate-array) |
 | [0292-nim-game](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0292-nim-game) |
 | [0504-base-7](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0504-base-7) |
@@ -18,12 +19,14 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0067-add-binary) |
 | [0260-single-number-iii](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0260-single-number-iii) |
 | [1486-xor-operation-in-an-array](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/1486-xor-operation-in-an-array) |
 ## String
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0032-longest-valid-parentheses) |
+| [0067-add-binary](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0125-valid-palindrome) |
 | [0179-largest-number](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0179-largest-number) |
 | [0205-isomorphic-strings](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0205-isomorphic-strings) |
@@ -159,4 +162,8 @@
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0292-nim-game) |
+## Simulation
+|  |
+| ------- |
+| [0067-add-binary](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0067-add-binary) |
 <!---LeetCode Topics End-->
