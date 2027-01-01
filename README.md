@@ -94,6 +94,7 @@
 | [0135-candy](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0135-candy) |
 | [0179-largest-number](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0179-largest-number) |
 | [0189-rotate-array](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0189-rotate-array) |
+| [0209-minimum-size-subarray-sum](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0209-minimum-size-subarray-sum) |
 | [0260-single-number-iii](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0260-single-number-iii) |
 | [0349-intersection-of-two-arrays](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0349-intersection-of-two-arrays) |
 | [0403-frog-jump](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0403-frog-jump) |
@@ -122,6 +123,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0209-minimum-size-subarray-sum) |
 | [0349-intersection-of-two-arrays](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0349-intersection-of-two-arrays) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0744-find-smallest-letter-greater-than-target) |
 ## String Matching
@@ -168,4 +170,12 @@
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0067-add-binary) |
+## Sliding Window
+|  |
+| ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0209-minimum-size-subarray-sum) |
+## Prefix Sum
+|  |
+| ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/Shivamyadav0203/Leetcode_challenge/tree/master/0209-minimum-size-subarray-sum) |
 <!---LeetCode Topics End-->
